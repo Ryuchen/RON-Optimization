@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-labelledby="title">
+<title id="title">扩展训练窗口与时间外评估</title>
+<rect width="100%" height="100%" fill="#fafbfe"/>
+<g font-family="Arial, PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">
+<text x="32.00" y="44.00" font-size="25" fill="#162640" text-anchor="start" font-weight="600">扩展训练窗口与时间外评估</text>
+<rect x="35.00" y="70.00" width="20.00" height="15" rx="4" fill="#6147b1"/>
+<text x="65.00" y="84.00" font-size="18" fill="#50647c" text-anchor="start" font-weight="400">训练段</text>
+<rect x="170.00" y="70.00" width="20.00" height="15" rx="4" fill="#00796b"/>
+<text x="200.00" y="84.00" font-size="18" fill="#50647c" text-anchor="start" font-weight="400">校准段</text>
+<rect x="304.00" y="70.00" width="20.00" height="15" rx="4" fill="#ac4a20"/>
+<text x="334.00" y="84.00" font-size="18" fill="#50647c" text-anchor="start" font-weight="400">测试段</text>
+<text x="965.00" y="84.00" font-size="17" fill="#50647c" text-anchor="end" font-weight="400">横轴为按日期排序后的样本序号</text>
+<text x="32.00" y="157.00" font-size="18" fill="#162640" text-anchor="start" font-weight="400">W1</text>
+<rect x="99.00" y="130.00" width="196.77" height="39" rx="4" fill="#6147b1"/>
+<text x="198.38" y="156.00" font-size="18" fill="#fff" text-anchor="middle" font-weight="600">95</text>
+<rect x="297.77" y="130.00" width="60.77" height="39" rx="4" fill="#00796b"/>
+<text x="329.15" y="156.00" font-size="18" fill="#fff" text-anchor="middle" font-weight="600">30</text>
+<rect x="360.54" y="130.00" width="102.62" height="39" rx="4" fill="#ac4a20"/>
+<text x="412.85" y="156.00" font-size="18" fill="#fff" text-anchor="middle" font-weight="600">50</text>
+<text x="960.00" y="157.00" font-size="19" fill="#162640" text-anchor="end" font-weight="400">82%</text>
+<text x="32.00" y="210.00" font-size="18" fill="#162640" text-anchor="start" font-weight="400">W2</text>
+<rect x="99.00" y="183.00" width="301.38" height="39" rx="4" fill="#6147b1"/>
+<text x="250.69" y="209.00" font-size="18" fill="#fff" text-anchor="middle" font-weight="600">145</text>
+<rect x="402.38" y="183.00" width="60.77" height="39" rx="4" fill="#00796b"/>
+<text x="433.77" y="209.00" font-size="18" fill="#fff" text-anchor="middle" font-weight="600">30</text>
+<rect x="465.15" y="183.00" width="102.62" height="39" rx="4" fill="#ac4a20"/>
+<text x="517.46" y="209.00" font-size="18" fill="#fff" text-anchor="middle" font-weight="600">50</text>
+<text x="960.00" y="210.00" font-size="19" fill="#162640" text-anchor="end" font-weight="400">94%</text>
+<text x="32.00" y="263.00" font-size="18" fill="#162640" text-anchor="start" font-weight="400">W3</text>
+<rect x="99.00" y="236.00" width="406.00" height="39" rx="4" fill="#6147b1"/>
+<text x="303.00" y="262.00" font-size="18" fill="#fff" text-anchor="middle" font-weight="600">195</text>
+<rect x="507.00" y="236.00" width="60.77" height="39" rx="4" fill="#00796b"/>
+<text x="538.38" y="262.00" font-size="18" fill="#fff" text-anchor="middle" font-weight="600">30</text>
+<rect x="569.77" y="236.00" width="102.62" height="39" rx="4" fill="#ac4a20"/>
+<text x="622.08" y="262.00" font-size="18" fill="#fff" text-anchor="middle" font-weight="600">50</text>
+<text x="960.00" y="263.00" font-size="19" fill="#162640" text-anchor="end" font-weight="400">84%</text>
+<text x="32.00" y="316.00" font-size="18" fill="#162640" text-anchor="start" font-weight="400">W4</text>
+<rect x="99.00" y="289.00" width="510.62" height="39" rx="4" fill="#6147b1"/>
+<text x="355.31" y="315.00" font-size="18" fill="#fff" text-anchor="middle" font-weight="600">245</text>
+<rect x="611.62" y="289.00" width="60.77" height="39" rx="4" fill="#00796b"/>
+<text x="643.00" y="315.00" font-size="18" fill="#fff" text-anchor="middle" font-weight="600">30</text>
+<rect x="674.38" y="289.00" width="102.62" height="39" rx="4" fill="#ac4a20"/>
+<text x="726.69" y="315.00" font-size="18" fill="#fff" text-anchor="middle" font-weight="600">50</text>
+<text x="960.00" y="316.00" font-size="19" fill="#162640" text-anchor="end" font-weight="400">92%</text>
+<text x="99.00" y="118.00" font-size="16" fill="#50647c" text-anchor="middle" font-weight="400">0</text>
+<text x="297.77" y="118.00" font-size="16" fill="#50647c" text-anchor="middle" font-weight="400">95</text>
+<text x="360.54" y="118.00" font-size="16" fill="#50647c" text-anchor="middle" font-weight="400">125</text>
+<text x="465.15" y="118.00" font-size="16" fill="#50647c" text-anchor="middle" font-weight="400">175</text>
+<text x="569.77" y="118.00" font-size="16" fill="#50647c" text-anchor="middle" font-weight="400">225</text>
+<text x="674.38" y="118.00" font-size="16" fill="#50647c" text-anchor="middle" font-weight="400">275</text>
+<text x="779.00" y="118.00" font-size="16" fill="#50647c" text-anchor="middle" font-weight="400">325</text>
+<text x="960.00" y="118.00" font-size="17" fill="#50647c" text-anchor="end" font-weight="400">联合覆盖率</text>
+<text x="32.00" y="367.00" font-size="18" fill="#50647c" text-anchor="start" font-weight="400">四个测试段共 200 个样本。联合覆盖率为 88%，校准目标为 90%。</text>
+</g></svg>

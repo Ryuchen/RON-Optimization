@@ -15,6 +15,11 @@ from samples import load
 
 
 def windows(n):
+    """Yield disjoint fit, calibration and test slices within each expanding fold.
+
+    The caller must pass data in ascending assay date order. The first 125
+    samples form the initial historical context and receive no test predictions.
+    """
     for start in range(125, n, 50):
         yield (
             slice(0, start - 30),
@@ -30,6 +35,11 @@ def rank_corr(x):
 
 
 def select(x, y):
+    """Rank eligible tags by the best stability-penalized correlation across targets.
+
+    Both feature selection and imputation statistics are fit-only operations.
+    Return source column indices and their corresponding training medians.
+    """
     # A tag must remain informative across time blocks, not just on the full sample.
     valid = np.flatnonzero(np.isfinite(x).mean(axis=0) >= 0.9)
     med = np.nanmedian(x[:, valid], axis=0)
@@ -64,6 +74,12 @@ def trees():
 
 
 def upper_margin(y, observed, predicted, level=0.90):
+    """Calibrate a joint one-sided margin on chronologically held-out residuals.
+
+    Training responses y determine the scales. Each calibration observation
+    contributes its largest signed normalized residual across the two targets.
+    This diagnostic does not establish coverage after candidate selection.
+    """
     # Shared one-sided score, with scales determined on fit rows only.
     scale = np.maximum(np.std(y, axis=0), 1e-8)
     score = np.max((observed - predicted) / scale, axis=1)
@@ -95,6 +111,13 @@ def candidates(state, ops, train_state, train_ops, step):
 
 
 def screen(model, state, ops, train_state, train_ops, step, margin, baseline, ids):
+    """Count eligible samples rather than individual candidate configurations.
+
+    Compare the same frozen response surface at unchanged and candidate inputs.
+    The observed baseline is reserved for retrospective scoring. Requiring a
+    reduction against both references prevents a large residual alone from
+    qualifying an unchanged prediction as an improvement.
+    """
     batches = [
         candidates(s, o, train_state, train_ops, step)
         for s, o in zip(state, ops, strict=True)

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="316" viewBox="0 0 840 316" role="img" aria-labelledby="title">
+<title id="title">133 号样本从原状态到单步候选的预测轨迹</title>
+<rect width="840" height="316" fill="#14132b" rx="14"/>
+<g fill="#f3f1ff" font-family="system-ui,sans-serif" font-size="14">
+<text x="26" y="34" font-weight="bold" font-size="18">样本 133　单步候选的离线诊断</text>
+<text x="814" y="34" text-anchor="end" fill="#ffc68a">未通过筛选</text>
+<text x="26" y="73">RON 损失</text>
+<path d="M26 90V244" stroke="#393855"/>
+<text x="26" y="261" fill="#cbc6e6">0%</text>
+<path d="M164 90V244" stroke="#393855"/>
+<text x="164" y="261" fill="#cbc6e6">50%</text>
+<path d="M302 90V244" stroke="#393855"/>
+<text x="302" y="261" fill="#cbc6e6">100%</text>
+<polyline points="26.00,149.52 53.60,149.52 81.20,149.52 108.80,149.52 136.40,149.52 164.00,149.52 191.60,149.52 219.20,149.52 246.80,149.52 274.40,149.52 302.00,149.52" fill="none" stroke="#ad96ff" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="342" y="154.52" fill="#ad96ff">1.167</text>
+<polyline points="26.00,105.50 53.60,105.50 81.20,105.50 108.80,105.50 136.40,105.50 164.00,105.50 191.60,105.50 219.20,105.50 246.80,105.50 274.40,105.50 302.00,105.50" fill="none" stroke="#ffbc73" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="342" y="110.50" fill="#ffbc73">1.717</text>
+<polyline points="26.00,177.56 53.60,177.56 81.20,177.56 108.80,177.56 136.40,177.56 164.00,177.56 191.60,177.56 219.20,177.56 246.80,177.56 274.40,177.56 302.00,177.56" fill="none" stroke="#66dec8" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="342" y="182.56" fill="#66dec8">0.817</text>
+<text x="442" y="73">产品硫含量 (μg/g)</text>
+<path d="M442 90V244" stroke="#393855"/>
+<text x="442" y="261" fill="#cbc6e6">0%</text>
+<path d="M580 90V244" stroke="#393855"/>
+<text x="580" y="261" fill="#cbc6e6">50%</text>
+<path d="M718 90V244" stroke="#393855"/>
+<text x="718" y="261" fill="#cbc6e6">100%</text>
+<polyline points="442.00,188.46 469.60,188.46 497.20,188.46 524.80,188.46 552.40,188.46 580.00,188.46 607.60,188.46 635.20,188.46 662.80,188.46 690.40,188.46 718.00,188.46" fill="none" stroke="#ad96ff" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="758" y="193.46" fill="#ad96ff">4.053</text>
+<polyline points="442.00,105.50 469.60,105.50 497.20,105.50 524.80,105.50 552.40,105.50 580.00,105.50 607.60,105.50 635.20,105.50 662.80,105.50 690.40,105.50 718.00,105.50" fill="none" stroke="#ffbc73" stroke-width="2.5" stroke-dasharray="none"/>
+<text x="758" y="110.50" fill="#ffbc73">10.219</text>
+<polyline points="442.00,175.73 469.60,175.73 497.20,175.73 524.80,175.73 552.40,175.73 580.00,175.73 607.60,175.73 635.20,175.73 662.80,175.73 690.40,175.73 718.00,175.73" fill="none" stroke="#66dec8" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="758" y="180.73" fill="#66dec8">5.000</text>
+<text x="26" y="294" fill="#ad96ff">━ 点预测</text>
+<text x="143" y="294" fill="#ffbc73">━ 加入误差余量</text>
+<text x="316" y="294" fill="#66dec8">┄ 筛选阈值</text>
+<text x="814" y="294" text-anchor="end" fill="#cbc6e6">横轴为单步移动比例</text>
+</g></svg>
